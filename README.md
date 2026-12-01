@@ -1,6 +1,6 @@
-# Malayalam animated reels, free
+# Paavakoothu 🎭
 
-A skill for AI coding agents that makes short vertical animated reels in Malayalam with free tools:
+*Paavakoothu* is Kerala's glove-puppet theatre. This is its digital cousin: a skill for AI coding agents that makes short vertical animated reels in Malayalam with free tools:
 clay, paper or cartoon puppets in a 3D set, a free Malayalam voice and word-by-word Manglish subtitles.
 
 Made by [@ijjathi.world](https://www.instagram.com/ijjathi.world/) after a follower asked *"Bro, how to create videos like this?"*.
@@ -21,6 +21,7 @@ This is the free version of the method: the channel's own reels use some paid to
 | Video | [Remotion](https://www.remotion.dev/docs/license/faq) | free for individuals and teams of up to 3 people |
 
 ## Install
+0. Download this repository: green **Code** button → **Download ZIP** (or `git clone https://github.com/ijjathi-world/paavakoothu`).
 1. Install [Node.js](https://nodejs.org) 18+, Python 3 and [ffmpeg](https://ffmpeg.org).
 2. `pip install edge-tts`
 3. Copy `template/` to a new folder, open a terminal there and run `npm install`.
