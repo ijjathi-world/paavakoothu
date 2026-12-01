@@ -1,0 +1,9 @@
+# One line per sentence:  ID | voice (midhun or sobhana, optional) | Malayalam
+# and under it:           > Manglish (the same words in Latin letters: these become the subtitles)
+# The Malayalam line and the Manglish line must have the same number of words.
+S01 | sobhana | കഞ്ഞി ആയി! വേഗം വാ.
+   > Kanji aayi! Vegam vaa.
+S02 | midhun | ഇപ്പോ വരാം അമ്മേ.
+   > Ippo varaam Amme.
+S03 | sobhana | എന്നും ഇത് തന്നെ പറയും.
+   > Ennum ithu thanne parayum.
